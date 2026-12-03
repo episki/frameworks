@@ -29,7 +29,7 @@
       "controls": [
         {
           "ref": "164.105(a)",
-          "label": "Organizational requirements",
+          "label": "Hybrid entities",
           "group": true,
           "controls": [
             {
@@ -64,7 +64,7 @@
         },
         {
           "ref": "164.105(b)",
-          "label": "Organizational requirements",
+          "label": "Affiliated covered entities",
           "group": true,
           "controls": [
             {
@@ -107,7 +107,7 @@
         },
         {
           "ref": "164.105(c)",
-          "label": "Organizational requirements",
+          "label": "Documentation",
           "group": true,
           "controls": [
             {
