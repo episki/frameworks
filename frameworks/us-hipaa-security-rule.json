@@ -1,0 +1,800 @@
+{
+  "key": "us-hipaa-security-rule",
+  "name": "HIPAA Security Rule",
+  "short_name": "HIPAA Security",
+  "version": "45 CFR Part 164, Subpart C",
+  "publisher": "US Department of Health and Human Services",
+  "source_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+  "scf_keys": [
+    "usa-federal-hipaa-security-rule-nist-sp-800-66-r2"
+  ],
+  "last_updated": "2026-12-02",
+  "effective_date": "2013-03-26",
+  "description": "HIPAA Security Standards for the Protection of Electronic Protected Health Information (45 CFR Part 164, Subpart C): administrative, physical and technical safeguards, organizational requirements and documentation, with the hybrid and affiliated entity requirements of § 164.105.",
+  "category": "framework",
+  "keywords": [
+    "security",
+    "electronic protected health information",
+    "ephi",
+    "healthcare",
+    "hipaa",
+    "safeguards",
+    "regulation"
+  ],
+  "controls": [
+    {
+      "ref": "164.105",
+      "label": "Organizational requirements",
+      "group": true,
+      "controls": [
+        {
+          "ref": "164.105(a)",
+          "label": "Organizational requirements",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.105(a)(1)",
+              "label": "Health care component",
+              "description": "Standard: Health care component. If a covered entity is a hybrid entity, the requirements of this part, other than the requirements of this section, §§ 164.314, and 164.504, apply only to the health care component(s) of the entity, as specified in this section."
+            },
+            {
+              "ref": "164.105(a)(2)",
+              "label": "Implementation specifications",
+              "description": "Implementation specifications:",
+              "group": true,
+              "controls": [
+                {
+                  "ref": "164.105(a)(2)(i)",
+                  "label": "Application of other provisions",
+                  "description": "Application of other provisions. In applying a provision of this part, other than the requirements of this section, §§ 164.314, and 164.504, to a hybrid entity:\n(A) A reference in such provision to a “covered entity” refers to a health care component of the covered entity;\n(B) A reference in such provision to a “health plan,” “covered health care provider,” or “health care clearinghouse,” refers to a health care component of the covered entity if such health care component performs the functions of a health plan, health care provider, or health care clearinghouse, as applicable;\n(C) A reference in such provision to “protected health information” refers to protected health information that is created or received by or on behalf of the health care component of the covered entity; and\n(D) A reference in such provision to “electronic protected health information” refers to electronic protected health information that is created, received, maintained, or transmitted by or on behalf of the health care component of the covered entity."
+                },
+                {
+                  "ref": "164.105(a)(2)(ii)",
+                  "label": "Safeguard requirements",
+                  "description": "Safeguard requirements. The covered entity that is a hybrid entity must ensure that a health care component of the entity complies with the applicable requirements of this part. In particular, and without limiting this requirement, such covered entity must ensure that:\n(A) Its health care component does not disclose protected health information to another component of the covered entity in circumstances in which subpart E of this part would prohibit such disclosure if the health care component and the other component were separate and distinct legal entities;\n(B) Its health care component protects electronic protected health information with respect to another component of the covered entity to the same extent that it would be required under subpart C of this part to protect such information if the health care component and the other component were separate and distinct legal entities;\n(C) If a person performs duties for both the health care component in the capacity of a member of the workforce of such component and for another component of the entity in the same capacity with respect to that component, such workforce member must not use or disclose protected health information created or received in the course of or incident to the member's work for the health care component in a way prohibited by subpart E of this part."
+                },
+                {
+                  "ref": "164.105(a)(2)(iii)",
+                  "label": "Responsibilities of the covered entity",
+                  "description": "Responsibilities of the covered entity. A covered entity that is a hybrid entity has the following responsibilities:\n(A) For purposes of subpart C of part 160 of this subchapter, pertaining to compliance and enforcement, the covered entity has the responsibility of complying with this part.\n(B) The covered entity is responsible for complying with §§ 164.316(a) and 164.530(i), pertaining to the implementation of policies and procedures to ensure compliance with applicable requirements of this part, including the safeguard requirements in paragraph (a)(2)(ii) of this section.\n(C) The covered entity is responsible for complying with §§ 164.314 and 164.504 regarding business associate arrangements and other organizational requirements.\n(D) The covered entity is responsible for designating the components that are part of one or more health care components of the covered entity and documenting the designation in accordance with paragraph (c) of this section, provided that, if the covered entity designates one or more health care components, it must include any component that would meet the definition of a covered entity or business associate if it were a separate legal entity. Health care component(s) also may include a component only to the extent that it performs covered functions."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ref": "164.105(b)",
+          "label": "Organizational requirements",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.105(b)(1)",
+              "label": "Affiliated covered entities",
+              "description": "Standard: Affiliated covered entities. Legally separate covered entities that are affiliated may designate themselves as a single covered entity for purposes of this part."
+            },
+            {
+              "ref": "164.105(b)(2)",
+              "label": "Implementation specifications",
+              "description": "Implementation specifications",
+              "group": true,
+              "controls": [
+                {
+                  "ref": "164.105(b)(2)(i)",
+                  "label": "Requirements for designation of an affiliated covered entity",
+                  "description": "Requirements for designation of an affiliated covered entity.",
+                  "group": true,
+                  "controls": [
+                    {
+                      "ref": "164.105(b)(2)(i)(A)",
+                      "label": "Legally separate covered entities may designate themselves (including…",
+                      "description": "Legally separate covered entities may designate themselves (including any health care component of such covered entity) as a single affiliated covered entity, for purposes of this part, if all of the covered entities designated are under common ownership or control."
+                    },
+                    {
+                      "ref": "164.105(b)(2)(i)(B)",
+                      "label": "The designation of an affiliated covered entity must be documented and…",
+                      "description": "The designation of an affiliated covered entity must be documented and the documentation maintained as required by paragraph (c) of this section."
+                    }
+                  ]
+                },
+                {
+                  "ref": "164.105(b)(2)(ii)",
+                  "label": "Safeguard requirements",
+                  "description": "Safeguard requirements. An affiliated covered entity must ensure that it complies with the applicable requirements of this part, including, if the affiliated covered entity combines the functions of a health plan, health care provider, or health care clearinghouse, §§ 164.308(a)(4)(ii)(A) and 164.504(g), as applicable."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ref": "164.105(c)",
+          "label": "Organizational requirements",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.105(c)(1)",
+              "label": "Documentation",
+              "description": "Standard: Documentation. A covered entity must maintain a written or electronic record of a designation as required by paragraphs (a) or (b) of this section."
+            },
+            {
+              "ref": "164.105(c)(2)",
+              "label": "Retention period",
+              "description": "Implementation specification: Retention period. A covered entity must retain the documentation as required by paragraph (c)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "164.306",
+      "label": "Security standards: General rules",
+      "group": true,
+      "controls": [
+        {
+          "ref": "164.306(a)",
+          "label": "Security standards: General rules",
+          "description": "Covered entities and business associates must do the following:",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.306(a)(1)",
+              "label": "Ensure the confidentiality, integrity, and availability of all…",
+              "description": "Ensure the confidentiality, integrity, and availability of all electronic protected health information the covered entity or business associate creates, receives, maintains, or transmits."
+            },
+            {
+              "ref": "164.306(a)(2)",
+              "label": "Protect against any reasonably anticipated threats or hazards to the…",
+              "description": "Protect against any reasonably anticipated threats or hazards to the security or integrity of such information."
+            },
+            {
+              "ref": "164.306(a)(3)",
+              "label": "Protect against any reasonably anticipated uses or disclosures of such…",
+              "description": "Protect against any reasonably anticipated uses or disclosures of such information that are not permitted or required under subpart E of this part."
+            },
+            {
+              "ref": "164.306(a)(4)",
+              "label": "Ensure compliance with this subpart by its workforce",
+              "description": "Ensure compliance with this subpart by its workforce."
+            }
+          ]
+        },
+        {
+          "ref": "164.306(b)",
+          "label": "Flexibility of approach",
+          "description": "Flexibility of approach.",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.306(b)(1)",
+              "label": "Covered entities and business associates may use any security measures…",
+              "description": "Covered entities and business associates may use any security measures that allow the covered entity or business associate to reasonably and appropriately implement the standards and implementation specifications as specified in this subpart."
+            },
+            {
+              "ref": "164.306(b)(2)",
+              "label": "In deciding which security measures to use, a covered entity or business…",
+              "description": "In deciding which security measures to use, a covered entity or business associate must take into account the following factors:\n(i) The size, complexity, and capabilities of the covered entity or business associate\n(ii) The covered entity's or the business associate's technical infrastructure, hardware, and software security capabilities.\n(iii) The costs of security measures.\n(iv) The probability and criticality of potential risks to electronic protected health information."
+            }
+          ]
+        },
+        {
+          "ref": "164.306(c)",
+          "label": "Standards",
+          "description": "Standards. A covered entity or business associate must comply with the applicable standards as provided in this section and in 164.308, 164.310, 164.312, 164.314 and 164.316 with respect to all electronic protected health information."
+        },
+        {
+          "ref": "164.306(d)",
+          "label": "Implementation specifications",
+          "description": "Implementation specifications. In this subpart:",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.306(d)(1)",
+              "label": "Implementation specifications are required or addressable",
+              "description": "Implementation specifications are required or addressable. If an implementation specification is required, the word “Required” appears in parentheses after the title of the implementation specification. If an implementation specification is addressable, the word “Addressable” appears in parentheses after the title of the implementation specification."
+            },
+            {
+              "ref": "164.306(d)(2)",
+              "label": "When a standard adopted in § 164.308, § 164.310, § 164.312, § 164.314…",
+              "description": "When a standard adopted in § 164.308, § 164.310, § 164.312, § 164.314, or § 164.316 includes required implementation specifications, a covered entity or business associate must implement the implementation specifications."
+            },
+            {
+              "ref": "164.306(d)(3)",
+              "label": "When a standard adopted in § 164.308, § 164.310, § 164.312, § 164.314…",
+              "description": "When a standard adopted in § 164.308, § 164.310, § 164.312, § 164.314, or § 164.316 includes addressable implementation specifications, a covered entity or business associate must—\n(i) Assess whether each implementation specification is a reasonable and appropriate safeguard in its environment, when analyzed with reference to the likely contribution to protecting electronic protected health information; and\n(ii) As applicable to the covered entity or business associate—\n  (A) Implement the implementation specification if reasonable and appropriate; or\n  (B) Implement the implementation specification if reasonable and appropriate; or. If implementing the implementation specification is not reasonable and appropriate—\n\n(1) Document why it would not be reasonable and appropriate to implement the implementation specification; and\n\n(2) Implement an equivalent alternative measure if reasonable and appropriate."
+            }
+          ]
+        },
+        {
+          "ref": "164.306(e)",
+          "label": "Maintenance",
+          "description": "A covered entity or business associate must review and modify the security measures implemented under this subpart as needed to continue provision of reasonable and appropriate protection of electronic protected health information, and update documentation of such security measures in accordance with § 164.316(b)(2)(iii)."
+        }
+      ]
+    },
+    {
+      "ref": "164.308",
+      "label": "Administrative safeguards",
+      "group": true,
+      "controls": [
+        {
+          "ref": "164.308(a)",
+          "label": "Administrative safeguards",
+          "description": "A covered entity or business associate must, in accordance with § 164.306:",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.308(a)(1)",
+              "label": "Security management process",
+              "group": true,
+              "controls": [
+                {
+                  "ref": "164.308(a)(1)(i)",
+                  "label": "Standard: Security management process",
+                  "description": "Implement policies and procedures to prevent, detect, contain, and correct security violations."
+                },
+                {
+                  "ref": "164.308(a)(1)(ii)",
+                  "label": "Implementation specifications",
+                  "description": "Implementation specifications:",
+                  "group": true,
+                  "controls": [
+                    {
+                      "ref": "164.308(a)(1)(ii)(A)",
+                      "label": "Risk analysis (Required)",
+                      "description": "Risk analysis (Required). Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate."
+                    },
+                    {
+                      "ref": "164.308(a)(1)(ii)(B)",
+                      "label": "Risk management (Required)",
+                      "description": "Risk management (Required). Implement security measures sufficient to reduce risks and vulnerabilities to a reasonable and appropriate level to comply with § 164.306(a)."
+                    },
+                    {
+                      "ref": "164.308(a)(1)(ii)(C)",
+                      "label": "Sanction policy (Required)",
+                      "description": "Sanction policy (Required). Apply appropriate sanctions against workforce members who fail to comply with the security policies and procedures of the covered entity or business associate."
+                    },
+                    {
+                      "ref": "164.308(a)(1)(ii)(D)",
+                      "label": "Information system activity review (Required)",
+                      "description": "Information system activity review (Required). Implement procedures to regularly review records of information system activity, such as audit logs, access reports, and security incident tracking reports."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ref": "164.308(a)(2)",
+              "label": "Standard: Assigned security responsibility",
+              "description": "Identify the security official who is responsible for the development and implementation of the policies and procedures required by this subpart for the covered entity or business associate."
+            },
+            {
+              "ref": "164.308(a)(3)",
+              "label": "Workforce security",
+              "group": true,
+              "controls": [
+                {
+                  "ref": "164.308(a)(3)(i)",
+                  "label": "Standard: Workforce security",
+                  "description": "Implement policies and procedures to ensure that all members of its workforce have appropriate access to electronic protected health information, as provided under paragraph (a)(4) of this section, and to prevent those workforce members who do not have access under paragraph (a)(4) of this section from obtaining access to electronic protected health information."
+                },
+                {
+                  "ref": "164.308(a)(3)(ii)",
+                  "label": "Implementation specifications",
+                  "description": "Implementation specifications:",
+                  "group": true,
+                  "controls": [
+                    {
+                      "ref": "164.308(a)(3)(ii)(A)",
+                      "label": "Authorization and/or supervision (Addressable)",
+                      "description": "Implement procedures for the authorization and/or supervision of workforce members who work with electronic protected health information or in locations where it might be accessed."
+                    },
+                    {
+                      "ref": "164.308(a)(3)(ii)(B)",
+                      "label": "Workforce clearance procedure (Addressable)",
+                      "description": "Implement procedures to determine that the access of a workforce member to electronic protected health information is appropriate."
+                    },
+                    {
+                      "ref": "164.308(a)(3)(ii)(C)",
+                      "label": "Termination procedures (Addressable)",
+                      "description": "Implement procedures for terminating access to electronic protected health information when the employment of, or other arrangement with, a workforce member ends or as required by determinations made as specified in paragraph (a)(3)(ii)(B) of this section."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ref": "164.308(a)(4)",
+              "label": "Information access management",
+              "group": true,
+              "controls": [
+                {
+                  "ref": "164.308(a)(4)(i)",
+                  "label": "Standard: Information access management",
+                  "description": "Implement policies and procedures for authorizing access to electronic protected health information that are consistent with the applicable requirements of subpart E of this part."
+                },
+                {
+                  "ref": "164.308(a)(4)(ii)",
+                  "label": "Implementation specifications",
+                  "description": "Implementation specifications:",
+                  "group": true,
+                  "controls": [
+                    {
+                      "ref": "164.308(a)(4)(ii)(A)",
+                      "label": "Isolating health care clearinghouse functions (Required)",
+                      "description": "If a health care clearinghouse is part of a larger organization, the clearinghouse must implement policies and procedures that protect the electronic protected health information of the clearinghouse from unauthorized access by the larger organization."
+                    },
+                    {
+                      "ref": "164.308(a)(4)(ii)(B)",
+                      "label": "Access authorization (Addressable)",
+                      "description": "Implement policies and procedures for granting access to electronic protected health information, for example, through access to a workstation, transaction, program, process, or other mechanism."
+                    },
+                    {
+                      "ref": "164.308(a)(4)(ii)(C)",
+                      "label": "Access establishment and modification (Addressable)",
+                      "description": "Implement policies and procedures that, based upon the covered entity's or the business associate's access authorization policies, establish, document, review, and modify a user's right of access to a workstation, transaction, program, or process."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ref": "164.308(a)(5)",
+              "label": "Security awareness and training",
+              "group": true,
+              "controls": [
+                {
+                  "ref": "164.308(a)(5)(i)",
+                  "label": "Standard: Security awareness and training",
+                  "description": "Implement a security awareness and training program for all members of its workforce (including management)."
+                },
+                {
+                  "ref": "164.308(a)(5)(ii)",
+                  "label": "Security awareness and training",
+                  "description": "Implement:",
+                  "group": true,
+                  "controls": [
+                    {
+                      "ref": "164.308(a)(5)(ii)(A)",
+                      "label": "Security reminders (Addressable)",
+                      "description": "Periodic security updates."
+                    },
+                    {
+                      "ref": "164.308(a)(5)(ii)(B)",
+                      "label": "Protection from malicious software (Addressable)",
+                      "description": "Procedures for guarding against, detecting, and reporting malicious software."
+                    },
+                    {
+                      "ref": "164.308(a)(5)(ii)(C)",
+                      "label": "Log-in monitoring (Addressable)",
+                      "description": "Procedures for monitoring log-in attempts and reporting discrepancies."
+                    },
+                    {
+                      "ref": "164.308(a)(5)(ii)(D)",
+                      "label": "Password management (Addressable)",
+                      "description": "Procedures for creating, changing, and safeguarding passwords."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ref": "164.308(a)(6)",
+              "label": "Security incident procedures",
+              "group": true,
+              "controls": [
+                {
+                  "ref": "164.308(a)(6)(i)",
+                  "label": "Standard: Security incident procedures",
+                  "description": "Implement policies and procedures to address security incidents."
+                },
+                {
+                  "ref": "164.308(a)(6)(ii)",
+                  "label": "Implementation specification: Response and reporting (Required)",
+                  "description": "Identify and respond to suspected or known security incidents; mitigate, to the extent practicable, harmful effects of security incidents that are known to the covered entity or business associate; and document security incidents and their outcomes."
+                }
+              ]
+            },
+            {
+              "ref": "164.308(a)(7)",
+              "label": "Contingency plan",
+              "group": true,
+              "controls": [
+                {
+                  "ref": "164.308(a)(7)(i)",
+                  "label": "Standard: Contingency plan",
+                  "description": "Establish (and implement as needed) policies and procedures for responding to an emergency or other occurrence (for example, fire, vandalism, system failure, and natural disaster) that damages systems that contain electronic protected health information."
+                },
+                {
+                  "ref": "164.308(a)(7)(ii)",
+                  "label": "Implementation specifications",
+                  "description": "Implementation specifications:",
+                  "group": true,
+                  "controls": [
+                    {
+                      "ref": "164.308(a)(7)(ii)(A)",
+                      "label": "Data backup plan (Required)",
+                      "description": "Establish and implement procedures to create and maintain retrievable exact copies of electronic protected health information."
+                    },
+                    {
+                      "ref": "164.308(a)(7)(ii)(B)",
+                      "label": "Disaster recovery plan (Required)",
+                      "description": "Establish (and implement as needed) procedures to restore any loss of data."
+                    },
+                    {
+                      "ref": "164.308(a)(7)(ii)(C)",
+                      "label": "Emergency mode operation plan (Required)",
+                      "description": "Establish (and implement as needed) procedures to enable continuation of critical business processes for protection of the security of electronic protected health information while operating in emergency mode."
+                    },
+                    {
+                      "ref": "164.308(a)(7)(ii)(D)",
+                      "label": "Testing and revision procedures (Addressable)",
+                      "description": "Implement procedures for periodic testing and revision of contingency plans."
+                    },
+                    {
+                      "ref": "164.308(a)(7)(ii)(E)",
+                      "label": "Applications and data criticality analysis (Addressable)",
+                      "description": "Assess the relative criticality of specific applications and data in support of other contingency plan components."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "ref": "164.308(a)(8)",
+              "label": "Standard: Evaluation",
+              "description": "Perform a periodic technical and nontechnical evaluation, based initially upon the standards implemented under this rule and, subsequently, in response to environmental or operational changes affecting the security of electronic protected health information, that establishes the extent to which a covered entity's or business associate's security policies and procedures meet the requirements of this subpart."
+            }
+          ]
+        },
+        {
+          "ref": "164.308(b)",
+          "label": "Business associate contracts and other arrangements",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.308(b)(1)",
+              "label": "Business associate contracts and other arrangements",
+              "description": "A covered entity may permit a business associate to create, receive, maintain, or transmit electronic protected health information on the covered entity's behalf only if the covered entity obtains satisfactory assurances, in accordance with § 164.314(a), that the business associate will appropriately safeguard the information. A covered entity is not required to obtain such satisfactory assurances from a business associate that is a subcontractor."
+            },
+            {
+              "ref": "164.308(b)(2)",
+              "label": "A business associate may permit a business associate that is a…",
+              "description": "A business associate may permit a business associate that is a subcontractor to create, receive, maintain, or transmit electronic protected health information on its behalf only if the business associate obtains satisfactory assurances, in accordance with § 164.314(a), that the subcontractor will appropriately safeguard the information."
+            },
+            {
+              "ref": "164.308(b)(3)",
+              "label": "Implementation specifications: Written contract or other arrangement (Required)",
+              "description": "Document the satisfactory assurances required by paragraph (b)(1) or (b)(2) of this section through a written contract or other arrangement with the business associate that meets the applicable requirements of § 164.314(a)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "164.310",
+      "label": "Physical safeguards",
+      "description": "A covered entity or business associate must, in accordance with § 164.306:",
+      "group": true,
+      "controls": [
+        {
+          "ref": "164.310(a)",
+          "label": "Facility access controls",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.310(a)(1)",
+              "label": "Standard: Facility access controls",
+              "description": "Implement policies and procedures to limit physical access to its electronic information systems and the facility or facilities in which they are housed, while ensuring that properly authorized access is allowed."
+            },
+            {
+              "ref": "164.310(a)(2)",
+              "label": "Implementation specifications",
+              "description": "Implementation specifications:",
+              "group": true,
+              "controls": [
+                {
+                  "ref": "164.310(a)(2)(i)",
+                  "label": "Contingency operations (Addressable)",
+                  "description": "Establish (and implement as needed) procedures that allow facility access in support of restoration of lost data under the disaster recovery plan and emergency mode operations plan in the event of an emergency."
+                },
+                {
+                  "ref": "164.310(a)(2)(ii)",
+                  "label": "Facility security plan (Addressable)",
+                  "description": "Implement policies and procedures to safeguard the facility and the equipment therein from unauthorized physical access, tampering, and theft."
+                },
+                {
+                  "ref": "164.310(a)(2)(iii)",
+                  "label": "Access control and validation procedures (Addressable)",
+                  "description": "Implement procedures to control and validate a person's access to facilities based on their role or function, including visitor control, and control of access to software programs for testing and revision."
+                },
+                {
+                  "ref": "164.310(a)(2)(iv)",
+                  "label": "Maintenance records (Addressable)",
+                  "description": "Implement policies and procedures to document repairs and modifications to the physical components of a facility which are related to security (for example, hardware, walls, doors, and locks)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ref": "164.310(b)",
+          "label": "Standard: Workstation use",
+          "description": "Implement policies and procedures that specify the proper functions to be performed, the manner in which those functions are to be performed, and the physical attributes of the surroundings of a specific workstation or class of workstation that can access electronic protected health information."
+        },
+        {
+          "ref": "164.310(c)",
+          "label": "Standard: Workstation security",
+          "description": "Implement physical safeguards for all workstations that access electronic protected health information, to restrict access to authorized users."
+        },
+        {
+          "ref": "164.310(d)",
+          "label": "Device and media controls",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.310(d)(1)",
+              "label": "Standard: Device and media controls",
+              "description": "Implement policies and procedures that govern the receipt and removal of hardware and electronic media that contain electronic protected health information into and out of a facility, and the movement of these items within the facility."
+            },
+            {
+              "ref": "164.310(d)(2)",
+              "label": "Implementation specifications",
+              "description": "Implementation specifications:",
+              "group": true,
+              "controls": [
+                {
+                  "ref": "164.310(d)(2)(i)",
+                  "label": "Disposal (Required)",
+                  "description": "Implement policies and procedures to address the final disposition of electronic protected health information, and/or the hardware or electronic media on which it is stored."
+                },
+                {
+                  "ref": "164.310(d)(2)(ii)",
+                  "label": "Media re-use (Required)",
+                  "description": "Implement procedures for removal of electronic protected health information from electronic media before the media are made available for re-use."
+                },
+                {
+                  "ref": "164.310(d)(2)(iii)",
+                  "label": "Accountability (Addressable)",
+                  "description": "Maintain a record of the movements of hardware and electronic media and any person responsible therefore."
+                },
+                {
+                  "ref": "164.310(d)(2)(iv)",
+                  "label": "Data backup and storage (Addressable)",
+                  "description": "Create a retrievable, exact copy of electronic protected health information, when needed, before movement of equipment."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "164.312",
+      "label": "Technical safeguards",
+      "description": "A covered entity or business associate must, in accordance with § 164.306:",
+      "group": true,
+      "controls": [
+        {
+          "ref": "164.312(a)",
+          "label": "Access control",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.312(a)(1)",
+              "label": "Standard: Access control",
+              "description": "Implement technical policies and procedures for electronic information systems that maintain electronic protected health information to allow access only to those persons or software programs that have been granted access rights as specified in § 164.308(a)(4)."
+            },
+            {
+              "ref": "164.312(a)(2)",
+              "label": "Implementation specifications",
+              "description": "Implementation specifications:",
+              "group": true,
+              "controls": [
+                {
+                  "ref": "164.312(a)(2)(i)",
+                  "label": "Unique user identification (Required)",
+                  "description": "Assign a unique name and/or number for identifying and tracking user identity."
+                },
+                {
+                  "ref": "164.312(a)(2)(ii)",
+                  "label": "Emergency access procedure (Required)",
+                  "description": "Establish (and implement as needed) procedures for obtaining necessary electronic protected health information during an emergency."
+                },
+                {
+                  "ref": "164.312(a)(2)(iii)",
+                  "label": "Automatic logoff (Addressable)",
+                  "description": "Implement electronic procedures that terminate an electronic session after a predetermined time of inactivity."
+                },
+                {
+                  "ref": "164.312(a)(2)(iv)",
+                  "label": "Encryption and decryption (Addressable)",
+                  "description": "Implement a mechanism to encrypt and decrypt electronic protected health information."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ref": "164.312(b)",
+          "label": "Standard: Audit controls",
+          "description": "Implement hardware, software, and/or procedural mechanisms that record and examine activity in information systems that contain or use electronic protected health information."
+        },
+        {
+          "ref": "164.312(c)",
+          "label": "Integrity",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.312(c)(1)",
+              "label": "Standard: Integrity",
+              "description": "Implement policies and procedures to protect electronic protected health information from improper alteration or destruction."
+            },
+            {
+              "ref": "164.312(c)(2)",
+              "label": "Implementation specification: Mechanism to authenticate electronic protected health information (Addressable)",
+              "description": "Implement electronic mechanisms to corroborate that electronic protected health information has not been altered or destroyed in an unauthorized manner"
+            }
+          ]
+        },
+        {
+          "ref": "164.312(d)",
+          "label": "Standard: Person or entity authentication",
+          "description": "Implement procedures to verify that a person or entity seeking access to electronic protected health information is the one claimed."
+        },
+        {
+          "ref": "164.312(e)",
+          "label": "Transmission security",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.312(e)(1)",
+              "label": "Standard: Transmission security",
+              "description": "Implement technical security measures to guard against unauthorized access to electronic protected health information that is being transmitted over an electronic communications network."
+            },
+            {
+              "ref": "164.312(e)(2)",
+              "label": "Implementation specifications",
+              "description": "Implementation specifications:",
+              "group": true,
+              "controls": [
+                {
+                  "ref": "164.312(e)(2)(i)",
+                  "label": "Integrity controls (Addressable)",
+                  "description": "Implement security measures to ensure that electronically transmitted electronic protected health information is not improperly modified without detection until disposed of."
+                },
+                {
+                  "ref": "164.312(e)(2)(ii)",
+                  "label": "Encryption (Addressable)",
+                  "description": "Implement a mechanism to encrypt electronic protected health information whenever deemed appropriate."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "164.314",
+      "label": "Organizational requirements",
+      "group": true,
+      "controls": [
+        {
+          "ref": "164.314(a)",
+          "label": "Business associate contracts or other arrangements",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.314(a)(1)",
+              "label": "Standard: Business associate contracts or other arrangements",
+              "description": "The contract or other arrangement required by § 164.308(b)(3) must meet the requirements of paragraph (a)(2)(i), (a)(2)(ii), or (a)(2)(iii) of this section, as applicable."
+            },
+            {
+              "ref": "164.314(a)(2)",
+              "label": "Implementation specifications (Required)",
+              "group": true,
+              "controls": [
+                {
+                  "ref": "164.314(a)(2)(i)",
+                  "label": "Business associate contracts",
+                  "description": "The contract must provide that the business associate will—",
+                  "group": true,
+                  "controls": [
+                    {
+                      "ref": "164.314(a)(2)(i)(A)",
+                      "label": "Comply with the applicable requirements of this subpart",
+                      "description": "Comply with the applicable requirements of this subpart"
+                    },
+                    {
+                      "ref": "164.314(a)(2)(i)(B)",
+                      "label": "In accordance with § 164.308(b)(2), ensure that any subcontractors that…",
+                      "description": "In accordance with § 164.308(b)(2), ensure that any subcontractors that create, receive, maintain, or transmit electronic protected health information on behalf of the business associate agree to comply with the applicable requirements of this subpart by entering into a contract or other arrangement that complies with this section; and"
+                    },
+                    {
+                      "ref": "164.314(a)(2)(i)(C)",
+                      "label": "Report to the covered entity any security incident of which it becomes…",
+                      "description": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured protected health information as required by § 164.410."
+                    }
+                  ]
+                },
+                {
+                  "ref": "164.314(a)(2)(ii)",
+                  "label": "Other arrangements",
+                  "description": "The covered entity is in compliance with paragraph (a)(1) of this section if it has another arrangement in place that meets the requirements of § 164.504(e)(3)."
+                },
+                {
+                  "ref": "164.314(a)(2)(iii)",
+                  "label": "Business associate contracts with subcontractors",
+                  "description": "The requirements of paragraphs (a)(2)(i) and (a)(2)(ii) of this section apply to the contract or other arrangement between a business associate and a subcontractor required by § 164.308(b)(4) in the same manner as such requirements apply to contracts or other arrangements between a covered entity and business associate."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ref": "164.314(b)",
+          "label": "Requirements for group health plans",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.314(b)(1)",
+              "label": "Standard: Requirements for group health plans",
+              "description": "Except when the only electronic protected health information disclosed to a plan sponsor is disclosed pursuant to § 164.504(f)(1)(ii) or (iii), or as authorized under § 164.508, a group health plan must ensure that its plan documents provide that the plan sponsor will reasonably and appropriately safeguard electronic protected health information created, received, maintained, or transmitted to or by the plan sponsor on behalf of the group health plan."
+            },
+            {
+              "ref": "164.314(b)(2)",
+              "label": "Implementation specifications (Required)",
+              "description": "The plan documents of the group health plan must be amended to incorporate provisions to require the plan sponsor to—\n(i) Implement administrative, physical, and technical safeguards that reasonably and appropriately protect the confidentiality, integrity, and availability of the electronic protected health information that it creates, receives, maintains, or transmits on behalf of the group health plan;\n(ii) Ensure that the adequate separation required by § 164.504(f)(2)(iii) is supported by reasonable and appropriate security measures;\n(iii) Ensure that any agent to whom it provides this information agrees to implement reasonable and appropriate security measures to protect the information; and\n(iv) Report to the group health plan any security incident of which it becomes aware."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "164.316",
+      "label": "Policies and procedures and documentation requirements",
+      "description": "A covered entity or business associate must, in accordance with § 164.306:",
+      "group": true,
+      "controls": [
+        {
+          "ref": "164.316(a)",
+          "label": "Standard: Policies and procedures",
+          "description": "Implement reasonable and appropriate policies and procedures to comply with the standards, implementation specifications, or other requirements of this subpart, taking into account those factors specified in § 164.306(b)(2)(i), (ii), (iii), and (iv). This standard is not to be construed to permit or excuse an action that violates any other standard, implementation specification, or other requirements of this subpart. A covered entity or business associate may change its policies and procedures at any time, provided that the changes are documented and are implemented in accordance with this subpart."
+        },
+        {
+          "ref": "164.316(b)",
+          "label": "Documentation",
+          "group": true,
+          "controls": [
+            {
+              "ref": "164.316(b)(1)",
+              "label": "Documentation",
+              "description": "Standard: Documentation.\n(i) Maintain the policies and procedures implemented to comply with this subpart in written (which may be electronic) form; and\n(ii) If an action, activity or assessment is required by this subpart to be documented, maintain a written (which may be electronic) record of the action, activity, or assessment."
+            },
+            {
+              "ref": "164.316(b)(2)",
+              "label": "Implementation specifications",
+              "description": "Implementation specifications:",
+              "group": true,
+              "controls": [
+                {
+                  "ref": "164.316(b)(2)(i)",
+                  "label": "Time limit (Required)",
+                  "description": "Retain the documentation required by paragraph (b)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later"
+                },
+                {
+                  "ref": "164.316(b)(2)(ii)",
+                  "label": "Availability (Required)",
+                  "description": "Make documentation available to those persons responsible for implementing the procedures to which the documentation pertains."
+                },
+                {
+                  "ref": "164.316(b)(2)(iii)",
+                  "label": "Updates (Required)",
+                  "description": "Review documentation periodically, and update as needed, in response to environmental or operational changes affecting the security of the electronic protected health information."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
