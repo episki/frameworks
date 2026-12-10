@@ -7,9 +7,9 @@
   "source_url": "https://www.cisecurity.org/controls",
   "scf_keys": [
     "cis-csc-8-1",
-    "cis-csc-8-1-ig1",
-    "cis-csc-8-1-ig2",
-    "cis-csc-8-1-ig3"
+    "cis-csc-ig1-8-1",
+    "cis-csc-ig2-8-1",
+    "cis-csc-ig3-8-1"
   ],
   "last_updated": "2026-01-14",
   "description": "Prioritized cybersecurity best practices to defend against common attacks.",
