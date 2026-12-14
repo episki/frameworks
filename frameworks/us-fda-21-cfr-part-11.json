@@ -1,0 +1,274 @@
+{
+  "key": "us-fda-21-cfr-part-11",
+  "name": "FDA 21 CFR Part 11",
+  "short_name": "21 CFR Part 11",
+  "version": "21 CFR Part 11 (as amended through 88 FR 13018, March 2023)",
+  "publisher": "US Food and Drug Administration",
+  "source_url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-11",
+  "scf_keys": [
+    "usa-federal-fda-21-cfr-part-11"
+  ],
+  "last_updated": "2026-12-14",
+  "effective_date": "1997-08-20",
+  "description": "FDA's rule for electronic records and electronic signatures (21 CFR Part 11): controls for closed and open systems, signature manifestations and signature/record linking (Subpart B), and electronic signature and identification code/password controls (Subpart C). It is the US baseline for computerized systems and data integrity behind GxP (GMP, GCP, GLP) records. Scope, implementation and definitions (§§ 11.1–11.3) are out of scope.",
+  "category": "regulation",
+  "keywords": [
+    "fda",
+    "gxp",
+    "electronic records",
+    "electronic signatures",
+    "data integrity",
+    "computerized system validation",
+    "audit trail",
+    "life sciences",
+    "pharmaceutical",
+    "medical devices",
+    "regulation"
+  ],
+  "controls": [
+    {
+      "ref": "11.10",
+      "label": "Controls for closed systems",
+      "group": false,
+      "description": "Persons who use closed systems to create, modify, maintain, or transmit electronic records shall employ procedures and controls designed to ensure the authenticity, integrity, and, when appropriate, the confidentiality of electronic records, and to ensure that the signer cannot readily repudiate the signed record as not genuine. Such procedures and controls shall include the following:",
+      "controls": [
+        {
+          "ref": "11.10(a)",
+          "label": "System validation",
+          "description": "Validation of systems to ensure accuracy, reliability, consistent intended performance, and the ability to discern invalid or altered records."
+        },
+        {
+          "ref": "11.10(b)",
+          "label": "Accurate and complete copies of records",
+          "description": "The ability to generate accurate and complete copies of records in both human readable and electronic form suitable for inspection, review, and copying by the agency. Persons should contact the agency if there are any questions regarding the ability of the agency to perform such review and copying of the electronic records."
+        },
+        {
+          "ref": "11.10(c)",
+          "label": "Protection and retrieval of records through the retention period",
+          "description": "Protection of records to enable their accurate and ready retrieval throughout the records retention period."
+        },
+        {
+          "ref": "11.10(d)",
+          "label": "Limiting system access to authorized individuals",
+          "description": "Limiting system access to authorized individuals."
+        },
+        {
+          "ref": "11.10(e)",
+          "label": "Secure, computer-generated, time-stamped audit trails",
+          "description": "Use of secure, computer-generated, time-stamped audit trails to independently record the date and time of operator entries and actions that create, modify, or delete electronic records. Record changes shall not obscure previously recorded information. Such audit trail documentation shall be retained for a period at least as long as that required for the subject electronic records and shall be available for agency review and copying."
+        },
+        {
+          "ref": "11.10(f)",
+          "label": "Operational system checks",
+          "description": "Use of operational system checks to enforce permitted sequencing of steps and events, as appropriate."
+        },
+        {
+          "ref": "11.10(g)",
+          "label": "Authority checks",
+          "description": "Use of authority checks to ensure that only authorized individuals can use the system, electronically sign a record, access the operation or computer system input or output device, alter a record, or perform the operation at hand."
+        },
+        {
+          "ref": "11.10(h)",
+          "label": "Device checks",
+          "description": "Use of device (e.g., terminal) checks to determine, as appropriate, the validity of the source of data input or operational instruction."
+        },
+        {
+          "ref": "11.10(i)",
+          "label": "Education, training and experience of personnel",
+          "description": "Determination that persons who develop, maintain, or use electronic record/electronic signature systems have the education, training, and experience to perform their assigned tasks."
+        },
+        {
+          "ref": "11.10(j)",
+          "label": "Written accountability policies for electronic signatures",
+          "description": "The establishment of, and adherence to, written policies that hold individuals accountable and responsible for actions initiated under their electronic signatures, in order to deter record and signature falsification."
+        },
+        {
+          "ref": "11.10(k)",
+          "label": "Controls over systems documentation",
+          "group": false,
+          "description": "Use of appropriate controls over systems documentation including:",
+          "controls": [
+            {
+              "ref": "11.10(k)(1)",
+              "label": "Distribution of, access to and use of system documentation",
+              "description": "Adequate controls over the distribution of, access to, and use of documentation for system operation and maintenance."
+            },
+            {
+              "ref": "11.10(k)(2)",
+              "label": "Revision and change control for system documentation",
+              "description": "Revision and change control procedures to maintain an audit trail that documents time-sequenced development and modification of systems documentation."
+            }
+          ]
+        }
+      ],
+      "guidance": [
+        {
+          "label": "FDA scope and application guidance (2003)",
+          "text": "FDA's guidance *Part 11, Electronic Records; Electronic Signatures — Scope and Application* says the agency interprets the scope of Part 11 narrowly and intends to exercise enforcement discretion over the validation (11.10(a)), audit trail (11.10(e)), record retention (11.10(c)) and record copying (11.10(b)) requirements, more broadly still for systems in operation before August 20, 1997. The rest of Part 11 stays in force, and records must still meet the underlying predicate rules. Decide the extent of validation and audit trails from a documented, justified assessment of risk to product quality, safety and record integrity.",
+          "source_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/part-11-electronic-records-electronic-signatures-scope-and-application"
+        }
+      ]
+    },
+    {
+      "ref": "11.30",
+      "label": "Controls for open systems",
+      "description": "Persons who use open systems to create, modify, maintain, or transmit electronic records shall employ procedures and controls designed to ensure the authenticity, integrity, and, as appropriate, the confidentiality of electronic records from the point of their creation to the point of their receipt. Such procedures and controls shall include those identified in § 11.10, as appropriate, and additional measures such as document encryption and use of appropriate digital signature standards to ensure, as necessary under the circumstances, record authenticity, integrity, and confidentiality."
+    },
+    {
+      "ref": "11.50",
+      "label": "Signature manifestations",
+      "group": true,
+      "controls": [
+        {
+          "ref": "11.50(a)",
+          "label": "Information shown with a signed record",
+          "group": false,
+          "description": "Signed electronic records shall contain information associated with the signing that clearly indicates all of the following:",
+          "controls": [
+            {
+              "ref": "11.50(a)(1)",
+              "label": "Printed name of the signer",
+              "description": "The printed name of the signer;"
+            },
+            {
+              "ref": "11.50(a)(2)",
+              "label": "Date and time of signing",
+              "description": "The date and time when the signature was executed; and"
+            },
+            {
+              "ref": "11.50(a)(3)",
+              "label": "Meaning of the signature",
+              "description": "The meaning (such as review, approval, responsibility, or authorship) associated with the signature."
+            }
+          ]
+        },
+        {
+          "ref": "11.50(b)",
+          "label": "Controls on, and display of, signature manifestations",
+          "description": "The items identified in paragraphs (a)(1), (a)(2), and (a)(3) of this section shall be subject to the same controls as for electronic records and shall be included as part of any human readable form of the electronic record (such as electronic display or printout)."
+        }
+      ]
+    },
+    {
+      "ref": "11.70",
+      "label": "Signature/record linking",
+      "description": "Electronic signatures and handwritten signatures executed to electronic records shall be linked to their respective electronic records to ensure that the signatures cannot be excised, copied, or otherwise transferred to falsify an electronic record by ordinary means."
+    },
+    {
+      "ref": "11.100",
+      "label": "General requirements for electronic signatures",
+      "group": true,
+      "controls": [
+        {
+          "ref": "11.100(a)",
+          "label": "Each electronic signature unique to one individual",
+          "description": "Each electronic signature shall be unique to one individual and shall not be reused by, or reassigned to, anyone else."
+        },
+        {
+          "ref": "11.100(b)",
+          "label": "Identity verification before issuing an electronic signature",
+          "description": "Before an organization establishes, assigns, certifies, or otherwise sanctions an individual's electronic signature, or any element of such electronic signature, the organization shall verify the identity of the individual."
+        },
+        {
+          "ref": "11.100(c)",
+          "label": "Certification to FDA of legally binding electronic signatures",
+          "group": false,
+          "description": "Persons using electronic signatures shall, prior to or at the time of such use, certify to the agency that the electronic signatures in their system, used on or after August 20, 1997, are intended to be the legally binding equivalent of traditional handwritten signatures.",
+          "controls": [
+            {
+              "ref": "11.100(c)(1)",
+              "label": "Handwritten certification submitted to FDA",
+              "description": "The certification shall be signed with a traditional handwritten signature and submitted in electronic or paper form. Information on where to submit the certification can be found on FDA's web page on Letters of Non-Repudiation Agreement."
+            },
+            {
+              "ref": "11.100(c)(2)",
+              "label": "Additional certification on FDA request",
+              "description": "Persons using electronic signatures shall, upon agency request, provide additional certification or testimony that a specific electronic signature is the legally binding equivalent of the signer's handwritten signature."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "11.200",
+      "label": "Electronic signature components and controls",
+      "group": true,
+      "controls": [
+        {
+          "ref": "11.200(a)",
+          "label": "Electronic signatures not based on biometrics",
+          "group": false,
+          "description": "Electronic signatures that are not based upon biometrics shall:",
+          "controls": [
+            {
+              "ref": "11.200(a)(1)",
+              "label": "At least two distinct identification components",
+              "group": false,
+              "description": "Employ at least two distinct identification components such as an identification code and password.",
+              "controls": [
+                {
+                  "ref": "11.200(a)(1)(i)",
+                  "label": "Series of signings within one continuous session",
+                  "description": "When an individual executes a series of signings during a single, continuous period of controlled system access, the first signing shall be executed using all electronic signature components; subsequent signings shall be executed using at least one electronic signature component that is only executable by, and designed to be used only by, the individual."
+                },
+                {
+                  "ref": "11.200(a)(1)(ii)",
+                  "label": "Signings outside a continuous session",
+                  "description": "When an individual executes one or more signings not performed during a single, continuous period of controlled system access, each signing shall be executed using all of the electronic signature components."
+                }
+              ]
+            },
+            {
+              "ref": "11.200(a)(2)",
+              "label": "Used only by their genuine owners",
+              "description": "Be used only by their genuine owners; and"
+            },
+            {
+              "ref": "11.200(a)(3)",
+              "label": "Misuse requires collaboration of two or more individuals",
+              "description": "Be administered and executed to ensure that attempted use of an individual's electronic signature by anyone other than its genuine owner requires collaboration of two or more individuals."
+            }
+          ]
+        },
+        {
+          "ref": "11.200(b)",
+          "label": "Electronic signatures based on biometrics",
+          "description": "Electronic signatures based upon biometrics shall be designed to ensure that they cannot be used by anyone other than their genuine owners."
+        }
+      ]
+    },
+    {
+      "ref": "11.300",
+      "label": "Controls for identification codes/passwords",
+      "group": false,
+      "description": "Persons who use electronic signatures based upon use of identification codes in combination with passwords shall employ controls to ensure their security and integrity. Such controls shall include:",
+      "controls": [
+        {
+          "ref": "11.300(a)",
+          "label": "Unique identification code and password combinations",
+          "description": "Maintaining the uniqueness of each combined identification code and password, such that no two individuals have the same combination of identification code and password."
+        },
+        {
+          "ref": "11.300(b)",
+          "label": "Periodic checking, recall or revision of issuances",
+          "description": "Ensuring that identification code and password issuances are periodically checked, recalled, or revised (e.g., to cover such events as password aging)."
+        },
+        {
+          "ref": "11.300(c)",
+          "label": "Loss management for tokens, cards and other devices",
+          "description": "Following loss management procedures to electronically deauthorize lost, stolen, missing, or otherwise potentially compromised tokens, cards, and other devices that bear or generate identification code or password information, and to issue temporary or permanent replacements using suitable, rigorous controls."
+        },
+        {
+          "ref": "11.300(d)",
+          "label": "Transaction safeguards against unauthorized use",
+          "description": "Use of transaction safeguards to prevent unauthorized use of passwords and/or identification codes, and to detect and report in an immediate and urgent manner any attempts at their unauthorized use to the system security unit, and, as appropriate, to organizational management."
+        },
+        {
+          "ref": "11.300(e)",
+          "label": "Initial and periodic testing of tokens, cards and other devices",
+          "description": "Initial and periodic testing of devices, such as tokens or cards, that bear or generate identification code or password information to ensure that they function properly and have not been altered in an unauthorized manner."
+        }
+      ]
+    }
+  ]
+}
